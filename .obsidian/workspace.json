@@ -23,8 +23,38 @@
               "icon": "lucide-layout-dashboard",
               "title": "mapa mental"
             }
+          },
+          {
+            "id": "95ad4976ea1bea8a",
+            "type": "leaf",
+            "state": {
+              "type": "split-diff-view",
+              "state": {
+                "aFile": "dev/AULAS - SEGUINDO GRADE ACADEMICA/BANCO DE DADOS 1/mapa mental.canvas",
+                "bFile": "dev/AULAS - SEGUINDO GRADE ACADEMICA/BANCO DE DADOS 1/mapa mental.canvas",
+                "aRef": "HEAD",
+                "bRef": ""
+              },
+              "icon": "diff",
+              "title": "Diff: mapa mental.canvas  (Index)"
+            }
+          },
+          {
+            "id": "7cad86564fa91af0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "conflict-files-obsidian-git.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "conflict-files-obsidian-git"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -223,8 +253,12 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "77b70d4e9c417436",
+  "active": "7cad86564fa91af0",
   "lastOpenFiles": [
+    "conflict-files-obsidian-git.md",
+    "DEV/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/mapa mental.canvas",
+    "concurso/Sem título.canvas",
+    "concurso",
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/REDES DE COMPUTADORES/mapa mental.canvas",
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/BANCO DE DADOS 1/mapa mental.canvas",
     "POLITICA.canvas",
@@ -235,9 +269,7 @@
     "carinhas castlestory.png",
     "Base.base",
     "Baratie_Infobox.webp",
-    "DEV/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/mapa mental.canvas",
     "LEITURAS/CAR GUSTAV JUNG.md",
-    "conflict-files-obsidian-git.md",
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/INTERAÇÃO HUMANO COMPUTADOR/docs/Interação Humano Computador.md",
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/INTERAÇÃO HUMANO COMPUTADOR/Sem título.canvas",
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/INTERAÇÃO HUMANO COMPUTADOR/docs",
@@ -255,7 +287,6 @@
     "Anima boat/IMGS/interno - salão",
     "Anima boat/IMGS/interno - cozinha",
     "Anima boat/IMGS/externo - restaurante - barco",
-    "Anima boat/IMGS",
     "LEITURAS/MARCEL PROUST.md",
     "FACULDADE/Relatório – Projeto Looker.md",
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/BANCO DE DADOS 1/docs/Normalização.md",
@@ -271,7 +302,6 @@
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/ALGORITMOS 1/docs/Estruturas condicionais.md",
     "DEV/aulas/BANCO DE DADOS 2/mapa mental.canvas",
     "DEV/aulas/Bem-vindo.md",
-    "DEV/desenvolvimento_web/desenvolvimento_web.canvas",
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/ALGORITMOS 1/docs/Operadores Aritmedicos.md",
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/ALGORITMOS 1/docs/Operadores Atribuicao.md",
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/ALGORITMOS 1/docs/Operadores Logicos.md",
