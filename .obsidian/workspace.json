@@ -13,51 +13,18 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "Anima boat/BrainStorm.canvas",
-                "viewState": {
-                  "x": 505.1937717301709,
-                  "y": -222.65876891360392,
-                  "zoom": -2.741747214709065
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "BrainStorm"
-            }
-          },
-          {
-            "id": "e1fb858daae6a713",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
                 "file": "DEV/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/mapa mental.canvas",
                 "viewState": {
-                  "x": 224.36567854337716,
-                  "y": 777.7947024369602,
-                  "zoom": -2.3333333333333326
+                  "x": -5076.879003676809,
+                  "y": 2545.4044109286024,
+                  "zoom": -3.333333333333333
                 }
               },
               "icon": "lucide-layout-dashboard",
               "title": "mapa mental"
             }
-          },
-          {
-            "id": "a66a77298f9f2324",
-            "type": "leaf",
-            "state": {
-              "type": "split-diff-view",
-              "state": {
-                "aFile": "LEITURAS/CAR GUSTAV JUNG.md",
-                "bFile": "LEITURAS/CAR GUSTAV JUNG.md",
-                "aRef": "HEAD",
-                "bRef": ""
-              },
-              "icon": "diff",
-              "title": "Diff: CAR GUSTAV JUNG  (Index)"
-            }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -256,11 +223,21 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "a66a77298f9f2324",
+  "active": "77b70d4e9c417436",
   "lastOpenFiles": [
+    "DEV/AULAS - SEGUINDO GRADE ACADEMICA/REDES DE COMPUTADORES/mapa mental.canvas",
+    "DEV/AULAS - SEGUINDO GRADE ACADEMICA/BANCO DE DADOS 1/mapa mental.canvas",
+    "POLITICA.canvas",
+    "Sem título.canvas",
+    "Pasted image 20261114135240.png",
+    "carinhas castlestory 1.png",
+    "Pasted image 20260928234709.png",
+    "carinhas castlestory.png",
+    "Base.base",
+    "Baratie_Infobox.webp",
+    "DEV/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/mapa mental.canvas",
     "LEITURAS/CAR GUSTAV JUNG.md",
     "conflict-files-obsidian-git.md",
-    "DEV/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/mapa mental.canvas",
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/INTERAÇÃO HUMANO COMPUTADOR/docs/Interação Humano Computador.md",
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/INTERAÇÃO HUMANO COMPUTADOR/Sem título.canvas",
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/INTERAÇÃO HUMANO COMPUTADOR/docs",
@@ -272,29 +249,19 @@
     "Anima boat/IMGS/tempo.webp",
     "Anima boat/IMGS/'macaco.jpg",
     "Anima boat/IMGS/interno - avaliador/personaficação.jpg",
-    "Anima boat/IMGS/online.jpg",
     "Anima boat/IMGS/decoração",
-    "Anima boat/IMGS/decoração/pet.jpg",
-    "Anima boat/IMGS/decoração/pet silvestres.jpg",
-    "Anima boat/IMGS/lucro e custo.jpg",
-    "Anima boat/IMGS/decoração/dj.jpg",
     "Anima boat/IMGS/interno - avaliador",
     "Anima boat/IMGS/externo - navegação",
     "Anima boat/IMGS/interno - salão",
     "Anima boat/IMGS/interno - cozinha",
     "Anima boat/IMGS/externo - restaurante - barco",
-    "Sem título.canvas",
     "Anima boat/IMGS",
-    "Base.base",
     "LEITURAS/MARCEL PROUST.md",
-    "POLITICA.canvas",
     "FACULDADE/Relatório – Projeto Looker.md",
-    "DEV/AULAS - SEGUINDO GRADE ACADEMICA/REDES DE COMPUTADORES/mapa mental.canvas",
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/BANCO DE DADOS 1/docs/Normalização.md",
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/KANBAN.md",
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/Engenharia de Software.md",
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/BANCO DE DADOS 1/docs/Modelagem - Relacionamento.md",
-    "DEV/AULAS - SEGUINDO GRADE ACADEMICA/BANCO DE DADOS 1/mapa mental.canvas",
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/BANCO DE DADOS 1/docs/BANCO DE DADOS.md",
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/ALGORITMOS 1/mapa mental.canvas",
     "DEV/AULAS - SEGUINDO GRADE ACADEMICA/ALGORITMOS 1/docs/ALGORITMOS.md",
