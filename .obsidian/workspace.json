@@ -13,15 +13,15 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "concurso/Sem título.canvas",
+                "file": "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/mapa menta.canvas",
                 "viewState": {
-                  "x": -5663.4936461396555,
-                  "y": -3053.343623171765,
-                  "zoom": -1.9999999999999998
+                  "x": -5649.3858020839225,
+                  "y": 437.0429363210336,
+                  "zoom": -1.666666666666666
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "Sem título"
+              "title": "mapa menta"
             }
           }
         ]
@@ -223,10 +223,22 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "35d44cabf254cd5e",
+  "active": "db6a6ac80cd443c4",
   "lastOpenFiles": [
-    "conflict-files-obsidian-git.md",
+    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/TESTE SISTEMA.md",
+    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/mapa menta.canvas",
+    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/TESTE ACEITAÇÃO.md",
+    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/TESTE DE INTEGRACAO.md",
+    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/TESTE UNITÁRIO.md",
+    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/TESTE DE REGRESSÃO.md",
+    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/Engenharia de Software.md",
+    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/TESTE Ñ FUNCIONAL.md",
+    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/TESTE FUNCIONAL.md",
+    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/KANBAN.md",
+    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ALGORITMOS 1/docs/Estruturas condicionais.md",
+    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ALGORITMOS 1/mapa mental.canvas",
     "concurso/Sem título.canvas",
+    "conflict-files-obsidian-git.md",
     "carinhas castlestory.png",
     "carinhas castlestory 1.png",
     "Sem título.canvas",
@@ -254,14 +266,10 @@
     "concurso",
     "dev/AULAS - SEGUINDO GRADE ACADEMICA/REDES DE COMPUTADORES/mapa mental.canvas",
     "LEITURAS/MARCEL PROUST.md",
-    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/mapa mental.canvas",
     "dev/desenvolvimento_web/desenvolvimento_web.canvas",
-    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ALGORITMOS 1/mapa mental.canvas",
     "dev/AULAS - SEGUINDO GRADE ACADEMICA/INTERAÇÃO HUMANO COMPUTADOR/Sem título.canvas",
     "dev/AULAS - SEGUINDO GRADE ACADEMICA/INTERAÇÃO HUMANO COMPUTADOR/docs/Interação Humano Computador.md",
     "dev/AULAS - SEGUINDO GRADE ACADEMICA/INTERAÇÃO HUMANO COMPUTADOR/imgs",
-    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/Engenharia de Software.md",
-    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/KANBAN.md",
     "POLITICA.canvas",
     "FACULDADE/Relatório – Projeto Looker.md",
     "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/BACKLOG.md",
@@ -271,14 +279,6 @@
     "dev/AULAS - SEGUINDO GRADE ACADEMICA/BANCO DE DADOS 1/docs/SQL.md",
     "dev/AULAS - SEGUINDO GRADE ACADEMICA/BANCO DE DADOS 1/docs/Normalização.md",
     "dev/AULAS - SEGUINDO GRADE ACADEMICA/BANCO DE DADOS 1/docs/Modelagem - Relacionamento.md",
-    "dev/AULAS - SEGUINDO GRADE ACADEMICA/BANCO DE DADOS 1/docs/BANCO DE DADOS.md",
-    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ALGORITMOS 1/docs/Operadores Relacionais.md",
-    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ALGORITMOS 1/docs/Operadores Logicos.md",
-    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ALGORITMOS 1/docs/Operadores Atribuicao.md",
-    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ALGORITMOS 1/docs/Operadores Aritmedicos.md",
-    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ALGORITMOS 1/docs/Estruturas sequencias.md",
-    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ALGORITMOS 1/docs/Estruturas de Repetição.md",
-    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ALGORITMOS 1/docs/Estruturas condicionais.md",
-    "Excalidraw/Drawing 2026-09-29 11.26.46.excalidraw.md"
+    "dev/AULAS - SEGUINDO GRADE ACADEMICA/BANCO DE DADOS 1/docs/BANCO DE DADOS.md"
   ]
 }
