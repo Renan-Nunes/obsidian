@@ -17,7 +17,7 @@
                 "viewState": {
                   "x": -5649.3858020839225,
                   "y": 437.0429363210336,
-                  "zoom": -1.666666666666666
+                  "zoom": -2.3333333333333326
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -223,10 +223,13 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "db6a6ac80cd443c4",
+  "active": "35d44cabf254cd5e",
   "lastOpenFiles": [
-    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/TESTE SISTEMA.md",
+    "conflict-files-obsidian-git.md",
+    "Pasted image 20261114135516.png",
     "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/mapa menta.canvas",
+    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/mapa mental.canvas",
+    "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/TESTE SISTEMA.md",
     "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/TESTE ACEITAÇÃO.md",
     "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/TESTE DE INTEGRACAO.md",
     "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/TESTE UNITÁRIO.md",
@@ -238,7 +241,6 @@
     "dev/AULAS - SEGUINDO GRADE ACADEMICA/ALGORITMOS 1/docs/Estruturas condicionais.md",
     "dev/AULAS - SEGUINDO GRADE ACADEMICA/ALGORITMOS 1/mapa mental.canvas",
     "concurso/Sem título.canvas",
-    "conflict-files-obsidian-git.md",
     "carinhas castlestory.png",
     "carinhas castlestory 1.png",
     "Sem título.canvas",
@@ -247,7 +249,6 @@
     "Pasted image 20261114140010.png",
     "Pasted image 20261114135651.jpg",
     "Pasted image 20261114135640.png",
-    "Pasted image 20261114135516.png",
     "Pasted image 20261114135441.png",
     "Pasted image 20261114135324.png",
     "Anima boat/IMGS/decoração",
@@ -270,7 +271,6 @@
     "dev/AULAS - SEGUINDO GRADE ACADEMICA/INTERAÇÃO HUMANO COMPUTADOR/Sem título.canvas",
     "dev/AULAS - SEGUINDO GRADE ACADEMICA/INTERAÇÃO HUMANO COMPUTADOR/docs/Interação Humano Computador.md",
     "dev/AULAS - SEGUINDO GRADE ACADEMICA/INTERAÇÃO HUMANO COMPUTADOR/imgs",
-    "POLITICA.canvas",
     "FACULDADE/Relatório – Projeto Looker.md",
     "dev/AULAS - SEGUINDO GRADE ACADEMICA/ENGENHARIA DE SOFTWARE 1/docs/BACKLOG.md",
     "dev/AULAS - SEGUINDO GRADE ACADEMICA/ALGORITMOS 1/docs/ALGORITMOS.md",
